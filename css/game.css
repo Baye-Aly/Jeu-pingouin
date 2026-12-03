@@ -255,6 +255,8 @@ progress::-moz-progress-bar {
   inset: 0;
   z-index: 1;
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr);
   place-items: center;
   overflow: hidden;
 }

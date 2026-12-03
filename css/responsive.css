@@ -314,14 +314,14 @@
   }
 
   .touch-btn {
-    width: 58px;
-    height: 58px;
-    border-radius: 16px;
+    width: 68px;
+    height: 68px;
+    border-radius: 18px;
   }
 
   .touch-btn--jump {
-    width: 68px;
-    height: 68px;
+    width: 80px;
+    height: 80px;
   }
 
   .level-banner__title {
@@ -401,13 +401,13 @@
   }
 
   .touch-btn {
-    width: 52px;
-    height: 52px;
+    width: 60px;
+    height: 60px;
   }
 
   .touch-btn--jump {
-    width: 62px;
-    height: 62px;
+    width: 72px;
+    height: 72px;
   }
 }
 
@@ -487,13 +487,13 @@
   }
 
   .touch-btn {
-    width: 52px;
-    height: 52px;
+    width: 60px;
+    height: 60px;
   }
 
   .touch-btn--jump {
-    width: 60px;
-    height: 60px;
+    width: 70px;
+    height: 70px;
   }
 
   .dom-panel {
@@ -518,6 +518,10 @@
   .touch-btn {
     backdrop-filter: blur(14px);
     background: rgba(8, 24, 43, 0.7);
+    padding-top: calc(env(safe-area-inset-top, 0px) + 8px);
+    padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 8px);
+    padding-left: calc(env(safe-area-inset-left, 0px) + 8px);
+    padding-right: calc(env(safe-area-inset-right, 0px) + 8px);
   }
 
   .hud-btn:hover,
