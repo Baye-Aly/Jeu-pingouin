@@ -529,6 +529,11 @@
   .level-card:hover {
     transform: none;
   }
+
+  /* Les téléphones jouent en portrait : on retire le message de rotation. */
+  .rotate-hint {
+    display: none;
+  }
 }
 
 /* ---------- Hauteur faible ---------- */
