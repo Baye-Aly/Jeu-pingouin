@@ -1,0 +1,11 @@
+{
+  "name": "pingu-prend-la-page",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Pingu prend la page ! — platformer HTML/CSS/JS pour la Nuit de l'Info 2026 (défi KPS).",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check js/config.js && node --check js/storage.js && node --check js/physics.js && node --check js/input.js && node --check js/audio.js && node --check js/levels.js && node --check js/level.js && node --check js/fx.js && node --check js/player.js && node --check js/game.js && node --check js/ui.js && node --check js/main.js"
+  }
+}
