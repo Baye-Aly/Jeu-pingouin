@@ -1,0 +1,334 @@
+/* =========================================================
+   PINGU PREND LA PAGE ! — Animations
+   ========================================================= */
+
+@keyframes aurora-drift {
+  0%   { transform: translate3d(-4%, -2%, 0) scale(1); }
+  50%  { transform: translate3d(3%, 4%, 0) scale(1.08); }
+  100% { transform: translate3d(-2%, 6%, 0) scale(0.96); }
+}
+
+@keyframes stars-twinkle {
+  from { opacity: 0.4; }
+  to   { opacity: 0.8; }
+}
+
+@keyframes snow-fall {
+  0% {
+    transform: translate3d(0, -10vh, 0) rotate(0deg);
+  }
+  100% {
+    transform: translate3d(var(--drift, 30px), 118vh, 0) rotate(320deg);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50%      { opacity: 0.35; transform: scale(0.8); }
+}
+
+@keyframes blink {
+  0%, 45%  { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+
+@keyframes glitch-x {
+  0%   { transform: translate(0, 0); clip-path: inset(0 0 72% 0); }
+  20%  { transform: translate(-4px, 1px); clip-path: inset(28% 0 40% 0); }
+  40%  { transform: translate(4px, -1px); clip-path: inset(62% 0 8% 0); }
+  60%  { transform: translate(-2px, 0); clip-path: inset(12% 0 66% 0); }
+  80%  { transform: translate(3px, 1px); clip-path: inset(48% 0 26% 0); }
+  100% { transform: translate(0, 0); clip-path: inset(0 0 72% 0); }
+}
+
+@keyframes halo-breathe {
+  from { transform: scale(0.94); opacity: 0.7; }
+  to   { transform: scale(1.08); opacity: 1; }
+}
+
+@keyframes mascot-float {
+  0%, 100% { transform: translateY(0) rotate(-1.2deg); }
+  50%      { transform: translateY(-16px) rotate(1.2deg); }
+}
+
+@keyframes shadow-pulse {
+  0%, 100% { transform: scaleX(1); opacity: 0.7; }
+  50%      { transform: scaleX(0.82); opacity: 0.45; }
+}
+
+@keyframes orbit-spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+@keyframes chip-float {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-9px); }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes result-in {
+  0%   { opacity: 0; transform: translateY(26px) scale(0.94); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes modal-in {
+  0%   { opacity: 0; transform: translateY(18px) scale(0.96); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes rotate-phone {
+  0%, 20%   { transform: rotate(0deg); }
+  50%, 70%  { transform: rotate(90deg); }
+  100%      { transform: rotate(90deg); }
+}
+
+@keyframes score-bump {
+  0%   { transform: scale(1); }
+  45%  { transform: scale(1.28); }
+  100% { transform: scale(1); }
+}
+
+@keyframes heart-hit {
+  0%   { transform: scale(1); }
+  30%  { transform: scale(1.5) rotate(-12deg); }
+  60%  { transform: scale(0.8) rotate(8deg); }
+  100% { transform: scale(0.85); }
+}
+
+@keyframes flash-red {
+  0%   { opacity: 0.55; }
+  100% { opacity: 0; }
+}
+
+@keyframes flash-heal {
+  0%   { opacity: 0.35; }
+  100% { opacity: 0; }
+}
+
+@keyframes crumble-shake {
+  0%   { transform: translate(0, 0) rotate(0deg); }
+  25%  { transform: translate(-1.5px, 1px) rotate(-0.4deg); }
+  50%  { transform: translate(1.5px, -1px) rotate(0.4deg); }
+  75%  { transform: translate(-1px, 0) rotate(-0.2deg); }
+  100% { transform: translate(1px, 1px) rotate(0.2deg); }
+}
+
+@keyframes fragment-float {
+  0%, 100% { transform: translateY(0) rotate(-4deg); }
+  50%      { transform: translateY(-9px) rotate(4deg); }
+}
+
+@keyframes halo-pulse {
+  0%, 100% { transform: scale(0.9); opacity: 0.5; }
+  50%      { transform: scale(1.25); opacity: 1; }
+}
+
+@keyframes fragment-pop {
+  0%   { transform: scale(1); opacity: 1; }
+  55%  { transform: scale(1.6) rotate(12deg); opacity: 1; }
+  100% { transform: scale(0.2) translateY(-24px); opacity: 0; }
+}
+
+@keyframes core-pulse {
+  0%, 100% { transform: scale(1); }
+  50%      { transform: scale(1.08); }
+}
+
+@keyframes hazard-blink {
+  0%, 70%  { opacity: 1; }
+  72%, 88% { opacity: 0.35; }
+  90%, 100% { opacity: 1; }
+}
+
+@keyframes bug-look {
+  0%, 40%   { transform: translateX(0); }
+  50%, 90%  { transform: translateX(2px); }
+  100%      { transform: translateX(0); }
+}
+
+@keyframes bug-leg {
+  from { transform: rotate(-18deg); }
+  to   { transform: rotate(18deg); }
+}
+
+@keyframes bug-squash {
+  0%   { transform: scale(1, 1); opacity: 1; }
+  45%  { transform: scale(1.35, 0.28) translateY(10px); opacity: 1; }
+  100% { transform: scale(1.5, 0.12) translateY(14px); opacity: 0; }
+}
+
+@keyframes flood-wave {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-180px); }
+}
+
+@keyframes scarf-wave {
+  0%, 100% { transform: rotate(-6deg) scaleY(1); }
+  50%      { transform: rotate(10deg) scaleY(0.92); }
+}
+
+@keyframes pingu-run {
+  0%   { transform: translateY(0) rotate(-3deg); }
+  100% { transform: translateY(-3px) rotate(3deg); }
+}
+
+@keyframes foot-step {
+  0%   { transform: translateY(0) rotate(-6deg); }
+  100% { transform: translateY(-3px) rotate(6deg); }
+}
+
+@keyframes wing-run {
+  0%   { transform: rotate(6deg); }
+  100% { transform: rotate(20deg); }
+}
+
+@keyframes pingu-idle {
+  0%, 100% { transform: translateY(0) scaleY(1); }
+  50%      { transform: translateY(-2px) scaleY(1.015); }
+}
+
+@keyframes pingu-blink {
+  0%, 92%, 100% { transform: scaleY(1); }
+  94%, 97%      { transform: scaleY(0.1); }
+}
+
+@keyframes pingu-jump {
+  0%   { transform: scaleY(0.86) scaleX(1.08); }
+  55%  { transform: scaleY(1.1) scaleX(0.94); }
+  100% { transform: scaleY(1) scaleX(1); }
+}
+
+@keyframes pingu-fall {
+  0%   { transform: rotate(-2deg) scaleY(0.98); }
+  100% { transform: rotate(2deg) scaleY(1.03); }
+}
+
+@keyframes pingu-hurt {
+  0%   { transform: translateX(0) rotate(0); filter: brightness(2); }
+  25%  { transform: translateX(-6px) rotate(-14deg); }
+  50%  { transform: translateX(6px) rotate(14deg); }
+  75%  { transform: translateX(-3px) rotate(-7deg); }
+  100% { transform: translateX(0) rotate(0); filter: brightness(1); }
+}
+
+@keyframes pingu-win {
+  0%   { transform: translateY(0) rotate(-4deg) scale(1); }
+  100% { transform: translateY(-9px) rotate(4deg) scale(1.03); }
+}
+
+@keyframes pingu-blink-fast {
+  0%, 49%  { opacity: 1; }
+  50%, 100% { opacity: 0.25; }
+}
+
+@keyframes banner-in {
+  0%   { opacity: 0; transform: scale(1.04); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+@keyframes banner-out {
+  0%   { opacity: 1; transform: scale(1); }
+  100% { opacity: 0; transform: scale(1.03); }
+}
+
+@keyframes line-grow {
+  0%   { transform: scaleX(0); opacity: 0; }
+  100% { transform: scaleX(1); opacity: 1; }
+}
+
+@keyframes corruption-flicker {
+  0%, 100% { opacity: 1; }
+  47%      { opacity: 1; }
+  48%      { opacity: 0.35; }
+  49%      { opacity: 1; }
+  72%      { opacity: 0.6; }
+  73%      { opacity: 1; }
+}
+
+@keyframes panel-slide {
+  from { opacity: 0; transform: translateX(18px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes particle-burst {
+  0% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(var(--dx, 0), var(--dy, -30px), 0) scale(0.2);
+  }
+}
+
+@keyframes dust-puff {
+  0%   { opacity: 0.7; transform: translate3d(0, 0, 0) scale(0.6); }
+  100% { opacity: 0; transform: translate3d(var(--dx, 0), -14px, 0) scale(1.6); }
+}
+
+@keyframes score-float {
+  0%   { opacity: 1; transform: translate(-50%, 0) scale(1); }
+  100% { opacity: 0; transform: translate(-50%, -42px) scale(1.1); }
+}
+
+@keyframes snow-burst {
+  0%   { opacity: 1; transform: translate(0, 0) scale(1); }
+  100% { opacity: 0; transform: translate(var(--dx, 0), var(--dy, 20px)) scale(0.3); }
+}
+
+@keyframes glyph-drift {
+  0%   { transform: translate3d(0, 0, 0); opacity: 0.15; }
+  50%  { opacity: 0.5; }
+  100% { transform: translate3d(20px, -40px, 0); opacity: 0.1; }
+}
+
+@keyframes level-shake {
+  0%, 100% { transform: translate(0, 0) scale(var(--stage-scale, 1)); }
+  20%      { transform: translate(-6px, 2px) scale(var(--stage-scale, 1)); }
+  40%      { transform: translate(5px, -3px) scale(var(--stage-scale, 1)); }
+  60%      { transform: translate(-4px, 1px) scale(var(--stage-scale, 1)); }
+  80%      { transform: translate(3px, -1px) scale(var(--stage-scale, 1)); }
+}
+
+.stage.is-shaking {
+  animation: level-shake 0.32s ease-in-out;
+}
+
+/* =========================================================
+   ACCESSIBILITÉ — mouvement réduit
+   ========================================================= */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .ambient__snow {
+    display: none;
+  }
+}
+
+body.reduce-motion .ambient__snow,
+body.reduce-motion .bg-glyphs {
+  display: none;
+}
+
+body.reduce-motion .el-fragment,
+body.reduce-motion .pingu__art,
+body.reduce-motion .pingu__scarf i,
+body.reduce-motion .el-bug .bug-leg {
+  animation: none !important;
+}
+
+body.reduce-motion .stage-scanlines {
+  opacity: 0.06;
+}

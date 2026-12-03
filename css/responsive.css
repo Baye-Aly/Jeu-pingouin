@@ -1,0 +1,556 @@
+/* =========================================================
+   PINGU PREND LA PAGE ! — Responsive & tactile
+   ========================================================= */
+
+/* ---------- Grands écrans : confort ---------- */
+@media (min-width: 1500px) {
+  .title-layout,
+  .browserbar,
+  .title-footer,
+  .panel-shell {
+    width: min(1320px, 100%);
+  }
+}
+
+/* ---------- Tablettes / petits laptops ---------- */
+@media (max-width: 1024px) {
+  .title-layout {
+    grid-template-columns: minmax(0, 1.2fr) minmax(220px, 0.8fr);
+    gap: 24px;
+  }
+
+  .mascot-img {
+    width: clamp(190px, 26vw, 270px);
+  }
+
+  .mascot-chip--top {
+    right: -2%;
+    font-size: 0.56rem;
+  }
+
+  .mascot-chip--bottom {
+    font-size: 0.56rem;
+  }
+
+  .hud-level__name {
+    max-width: 130px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .hud-center {
+    gap: 12px;
+  }
+}
+
+/* ---------- Mobile / tablette portrait ---------- */
+@media (max-width: 880px) {
+  .title-layout {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    padding-top: 20px;
+  }
+
+  .title-mascot {
+    order: -1;
+    min-height: 190px;
+  }
+
+  .mascot-img {
+    width: clamp(150px, 34vw, 210px);
+  }
+
+  .mascot-orbit--a {
+    width: 200px;
+  }
+
+  .mascot-orbit--b {
+    width: 250px;
+  }
+
+  .mascot-chip--top {
+    top: 4%;
+    right: 8%;
+  }
+
+  .mascot-chip--bottom {
+    bottom: 2%;
+    left: 8%;
+  }
+
+  .game-title {
+    font-size: clamp(3rem, 12vw, 5.4rem);
+  }
+
+  .title-hint {
+    font-size: 0.64rem;
+  }
+
+  .browserbar {
+    margin-top: 10px;
+  }
+
+  .title-footer {
+    padding-bottom: 18px;
+  }
+
+  .title-footer__note {
+    display: none;
+  }
+
+  .panel-head {
+    flex-wrap: wrap;
+    align-items: flex-start;
+  }
+
+  .panel-progress {
+    margin-left: auto;
+  }
+
+  .panel-foot {
+    flex-wrap: wrap;
+  }
+
+  .panel-foot .btn {
+    width: 100%;
+  }
+
+  /* HUD sur deux rangées */
+  .game-hud {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 8px;
+    padding-bottom: 9px;
+  }
+
+  .hud-center {
+    position: static;
+    order: 3;
+    width: 100%;
+    transform: none;
+    justify-content: center;
+    gap: 14px;
+  }
+
+  .hud-fragments {
+    padding: 5px 10px;
+  }
+
+  .hud-score strong {
+    font-size: 0.85rem;
+  }
+
+  .game-toast {
+    top: 112px;
+  }
+
+  .dom-panel {
+    top: auto;
+    left: 8px;
+    right: 8px;
+    bottom: 8px;
+    width: auto;
+    height: min(44vh, 330px);
+  }
+
+  .how-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .how-keys {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* ---------- Téléphones ---------- */
+@media (max-width: 600px) {
+  .browserbar {
+    padding: 8px 12px;
+    font-size: 0.62rem;
+  }
+
+  .browserbar__url {
+    display: none;
+  }
+
+  .browserbar__status {
+    margin-left: auto;
+    font-size: 0.58rem;
+  }
+
+  .title-layout {
+    min-height: auto;
+    padding: 12px 0 20px;
+  }
+
+  .title-copy {
+    text-align: left;
+  }
+
+  .eyebrow {
+    font-size: 0.58rem;
+    letter-spacing: 0.14em;
+  }
+
+  .game-title {
+    font-size: clamp(2.8rem, 15vw, 4.6rem);
+  }
+
+  .game-title__sub {
+    font-size: 0.44em;
+  }
+
+  .tagline {
+    font-size: 0.95rem;
+  }
+
+  .title-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 9px;
+    width: 100%;
+  }
+
+  .title-actions .btn--xl {
+    grid-column: 1 / -1;
+    width: 100%;
+  }
+
+  .title-actions .icon-btn {
+    width: 100%;
+    border-radius: var(--radius-md);
+  }
+
+  .title-meta {
+    gap: 18px;
+  }
+
+  .difficulty {
+    width: 100%;
+  }
+
+  .difficulty__options {
+    display: flex;
+    width: 100%;
+  }
+
+  .diff-btn {
+    flex: 1;
+    padding: 0.5em 0.4em;
+  }
+
+  .best-score {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+  }
+
+  .best-score__label {
+    margin-bottom: 0;
+  }
+
+  .best-score__value {
+    font-size: 1.15rem;
+  }
+
+  .title-hint {
+    display: none;
+  }
+
+  .title-footer {
+    gap: 6px;
+  }
+
+  .tag-chip {
+    font-size: 0.54rem;
+    padding: 3px 7px;
+  }
+
+  .title-mascot {
+    min-height: 165px;
+  }
+
+  .mascot-chip {
+    display: none;
+  }
+
+  .hud-btn {
+    width: 36px;
+    height: 36px;
+  }
+
+  .hud-btn--label {
+    width: auto;
+    padding: 0 8px;
+    font-size: 0.58rem;
+  }
+
+  .hud-level {
+    padding: 6px 9px;
+  }
+
+  .hud-level__name {
+    display: none;
+  }
+
+  .hud-lives {
+    padding: 5px 7px;
+  }
+
+  .heart {
+    font-size: 0.78rem;
+  }
+
+  .hud-fragments__bar {
+    width: 64px;
+  }
+
+  .game-toast {
+    top: 104px;
+    max-width: calc(100vw - 24px);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-size: 0.62rem;
+  }
+
+  .touch-btn {
+    width: 58px;
+    height: 58px;
+    border-radius: 16px;
+  }
+
+  .touch-btn--jump {
+    width: 68px;
+    height: 68px;
+  }
+
+  .level-banner__title {
+    font-size: 1.8rem;
+  }
+
+  .level-banner__hint {
+    font-size: 0.78rem;
+  }
+
+  .result__stats {
+    gap: 6px;
+  }
+
+  .result-stat {
+    padding: 10px 4px;
+  }
+
+  .result-stat__value {
+    font-size: 0.92rem;
+  }
+
+  .modal__head,
+  .modal__body,
+  .modal__foot {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+
+  .setting-row {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .range-wrap {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .level-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .panel-head {
+    gap: 14px;
+  }
+
+  .panel-title {
+    font-size: 1.55rem;
+  }
+
+  .panel-progress strong {
+    font-size: 1.25rem;
+  }
+}
+
+/* ---------- Très petits écrans ---------- */
+@media (max-width: 380px) {
+  .game-title {
+    font-size: 2.6rem;
+  }
+
+  .title-actions {
+    grid-template-columns: 1fr;
+  }
+
+  .title-actions .btn--xl {
+    grid-column: auto;
+  }
+
+  .hud-lives {
+    display: none;
+  }
+
+  .hud-fragments__glyph {
+    display: none;
+  }
+
+  .touch-btn {
+    width: 52px;
+    height: 52px;
+  }
+
+  .touch-btn--jump {
+    width: 62px;
+    height: 62px;
+  }
+}
+
+/* ---------- Paysage sur téléphone ---------- */
+@media (max-height: 560px) and (orientation: landscape) {
+  .screen--title {
+    padding: 0 24px;
+  }
+
+  .browserbar {
+    margin-top: 8px;
+    padding: 6px 12px;
+  }
+
+  .title-layout {
+    grid-template-columns: minmax(0, 1.3fr) minmax(160px, 0.7fr);
+    min-height: calc(100dvh - 110px);
+    padding: 10px 0;
+    gap: 18px;
+  }
+
+  .title-mascot {
+    order: 0;
+    min-height: 220px;
+  }
+
+  .mascot-img {
+    width: 170px;
+  }
+
+  .mascot-chip {
+    display: none;
+  }
+
+  .game-title {
+    font-size: clamp(2.6rem, 8vw, 4.2rem);
+    margin: 8px 0;
+  }
+
+  .tagline {
+    font-size: 0.85rem;
+  }
+
+  .title-actions {
+    margin-top: 12px;
+  }
+
+  .title-meta {
+    margin-top: 12px;
+  }
+
+  .title-hint,
+  .title-footer {
+    display: none;
+  }
+
+  .title-actions .btn {
+    padding: 0.65em 1em;
+    font-size: 0.72rem;
+  }
+
+  .game-hud {
+    padding-top: max(6px, env(safe-area-inset-top));
+    padding-bottom: 6px;
+  }
+
+  .game-toast {
+    top: 74px;
+  }
+
+  .level-banner__title {
+    font-size: 1.6rem;
+  }
+
+  .level-banner__hint {
+    font-size: 0.74rem;
+  }
+
+  .touch-btn {
+    width: 52px;
+    height: 52px;
+  }
+
+  .touch-btn--jump {
+    width: 60px;
+    height: 60px;
+  }
+
+  .dom-panel {
+    top: 62px;
+    bottom: 8px;
+    height: auto;
+    width: 300px;
+    left: auto;
+    right: 8px;
+  }
+}
+
+/* ---------- Orientation portrait : invite discrète ---------- */
+@media (orientation: portrait) and (max-width: 600px) {
+  .corruption-badge {
+    display: none;
+  }
+}
+
+/* ---------- Écrans tactiles ---------- */
+@media (hover: none) and (pointer: coarse) {
+  .touch-btn {
+    backdrop-filter: blur(14px);
+    background: rgba(8, 24, 43, 0.7);
+  }
+
+  .hud-btn:hover,
+  .btn:hover,
+  .level-card:hover {
+    transform: none;
+  }
+}
+
+/* ---------- Hauteur faible ---------- */
+@media (max-height: 700px) and (min-width: 881px) {
+  .title-layout {
+    min-height: calc(100dvh - 140px);
+    padding: 14px 0;
+  }
+
+  .game-title {
+    font-size: clamp(3.4rem, 8vw, 6.4rem);
+  }
+
+  .mascot-img {
+    width: clamp(190px, 21vw, 270px);
+  }
+
+  .title-actions {
+    margin-top: 18px;
+  }
+
+  .title-meta {
+    margin-top: 18px;
+  }
+
+  .title-hint {
+    margin-top: 14px;
+  }
+}
